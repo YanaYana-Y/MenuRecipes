@@ -14,11 +14,11 @@
 
 ## Стек
 
-- **Python 3** — язык разработки
-- **Tkinter** — графический интерфейс (входит в стандартную библиотеку Python)
-- **MySQL** — база данных
-- **mysql-connector-python** — подключение Python к MySQL
-- **phpMyAdmin / Laragon** — работа с БД
+- **Python 3** - язык разработки
+- **Tkinter** - графический интерфейс (входит в стандартную библиотеку Python)
+- **MySQL** - база данных
+- **mysql-connector-python** - подключение Python к MySQL
+- **phpMyAdmin / Laragon** - работа с БД
 
 ## База данных
 
